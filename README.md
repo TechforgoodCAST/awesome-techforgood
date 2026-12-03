@@ -30,6 +30,7 @@ A selection of open source social good projects can be found on [GitHub's Social
 - [Code for America](https://github.com/codeforamerica) - making Government work for the people, by the people, in the 21st century.
 - [Find That Charity](https://github.com/TechforgoodCAST/find-that-charity) - search engine for UK charities, with elasticsearch back end.
 - [Free Code Camp nonprofit email service](https://github.com/FreeCodeCamp/nonprofit-email-service) - helping nonprofits manage their email campaigns without having to use third party services.
+- [Galpu Voice Finder](https://github.com/impact-connect-in/galpu-voice-finder) - ask by voice, in your language: hear the best grants and fellowships for your nonprofit. Free prototype (MIT).
 - [HelpText](https://github.com/open-ecommerce/helptext) - open source app for SMS managment in nonprofit organisations.
 - [Humanitarian Open Street Map](https://github.com/hotosm) - open, free map data for humanitarian aid and development.
 - [KoBoToolbox](https://github.com/kobotoolbox) - Simple, robust and powerful tools For data collection in demanding contexts.
