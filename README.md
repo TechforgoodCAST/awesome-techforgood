@@ -37,6 +37,7 @@ A selection of open source social good projects can be found on [GitHub's Social
 - [Luftdaten.info](https://luftdaten.info/en/home-en/) - International citizen science project to build particulate matter sensors cheaply and network the results. [Map](https://maps.luftdaten.info), [GitHub](https://github.com/opendata-stuttgart)
 - [Nonprofit Donations](https://github.com/impact-connect-in/nonprofit-donations-wp) - free WordPress plugin for Indian nonprofits: donations by UPI straight to the NGO bank account, no middleman or cut (GPL-2.0).
 - [Nonprofit Forms](https://github.com/impact-connect-in/nonprofit-forms-wp) - simple, spam-free enquiry, volunteer and beneficiary forms for nonprofits, no CAPTCHA or outside trackers (GPL-2.0).
+- [Nonprofit Seva](https://github.com/impact-connect-in/nonprofit-seva) - free WordPress theme for NGO websites: donate, transparency and volunteer pages, works with no plugins (GPL-2.0).
 - [Open Bionics](https://github.com/OpenBionics) - open source initiative for the development of affordable, light-weight, modular robot and prosthetic hands.
 - [Open Data Kit](https://github.com/opendatakit) - Free and open-source set of tools for collecting data in challenging environments
 - [Open Knowledge Foundation](https://github.com/okfn) - helping civil society groups access and use data to take action on social problems.
