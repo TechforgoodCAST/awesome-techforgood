@@ -40,6 +40,7 @@ A selection of open source social good projects can be found on [GitHub's Social
 - [Rapid SMS](https://github.com/rapidsms/rapidsms) - open source framework for building interactive SMS applications, integrating with Django to provide a rich reporting interface. Created by the Innovation Team at UNICEF.
 - [SoGive](https://github.com/winterstein/sogive-app) - database of charities (mostly but not exclusively UK based at present) with models of the impact they achieve, with a donation-tracking / fund-raising web-app. SoGive has links with the Effective Altruism (EA) movement.
 - [Smart Elect](https://github.com/SmartElect) - SMS voter registration, plus web and mobile tools that improve data accuracy, transparency, and visual reporting across the elections process.
+- [StillProblem](https://stillproblem.my.id/) - open-source board of news-verified everyday problems by country, labelled Solved, Partially solved or Open gap, with mapped services and where AI honestly stops. [GitHub](https://github.com/dwijokosusilo777-ai/still-broken)
 - [Tech Forward](https://github.com/mattstauffer/tech-forward-gomix) - collection of tech-focused projects organisations and tools working for social progress.
 - [Wayfindr](https://github.com/wayfindrltd) - open standard of audio navigation for vision impaired people (+ demo iOS app).
 - [Wevolver](https://github.com/Wevolver) - hardware projects repository hosting service. Robotics, drones, 3D printers etc.
